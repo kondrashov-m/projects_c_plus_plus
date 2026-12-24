@@ -11,3 +11,5 @@
 5. [Указатели](Указатели.pdf)
 6. [Структуры и перечисления](Структуры%20и%20перечисления.pdf)
 7. [Объекты и классы](Объекты%20и%20классы.pdf)
+
+<div align="center"><img width="148" height="34" alt="logo" src="https://github.com/user-attachments/assets/1ecfceb6-0999-4955-b38c-b66cd067c2c3" /></div>
